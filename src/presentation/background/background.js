@@ -12,5 +12,19 @@ browser.tabs.onCreated.addListener(() => {
   windowTitler.refreshPresentationForAllWindows();
 });
 
+browser.windows.onCreated.addListener(() => {
+  windowTitler.refreshPresentationForAllWindows();
+});
+
+browser.windows.onFocusChanged.addListener(() => {
+  windowTitler.refreshPresentationForAllWindows();
+});
+
 // Needs to run if the session is restored automatically, without the session manager window.
 windowTitler.refreshPresentationForAllWindows();
+
+// At startup this script can run before the session restore has put back the stored window
+// titles, and no event follows when it has.
+[2, 5, 10, 20, 40, 60].forEach((delaySeconds) => {
+  setTimeout(() => windowTitler.refreshPresentationForAllWindows(), delaySeconds * 1000);
+});

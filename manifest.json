@@ -1,11 +1,15 @@
 {
   "manifest_version": 2,
-  "name": "Window Titler",
-  "version": "3.0",
+  "name": "Window Titler Revived",
+  "version": "3.1",
   "description": "Label your windows and profiles using custom window titles.",
-  "applications": {
+  "browser_specific_settings": {
     "gecko": {
-      "id": "{35dd5f9a-ca89-4643-b107-f07d09cc94b5}"
+      "id": "window-titler-restore-fix@haferburg",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
   "options_ui": {
@@ -14,7 +18,7 @@
     "chrome_style": true
   },
   "browser_action": {
-    "default_title": "Window Titler",
+    "default_title": "Window Titler Revived",
     "default_popup": "/src/presentation/popup/popup.html",
     "default_icon": "/assets/icons/dark/icon-32.png",
     "theme_icons": [

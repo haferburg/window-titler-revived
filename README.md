@@ -1,12 +1,11 @@
-Window Titler
-=============
-
-![downloads shield](https://img.shields.io/amo/dw/window-titler)
-![users shield](https://img.shields.io/amo/users/window-titler)
+Window Titler Revived
+=====================
 
 ![icon](assets/icons/dark/icon-128.png)
 
 Label your windows and profiles using custom window titles.
+
+This is a fork of [Window Titler](https://github.com/tpamula/webextension-window-titler) by Tomasz Pamula, whose last release (3.0) is from 2019. It fixes window titles staying empty after Firefox restores a session at startup ([#66](https://github.com/tpamula/webextension-window-titler/issues/66), [#56](https://github.com/tpamula/webextension-window-titler/issues/56)). It is a separate add-on, so titles set with the original add-on don't carry over.
 
 Usage
 -----
@@ -28,12 +27,12 @@ Permissions
 Feedback & contributing
 -----------------------
 This project is fully open source. Feedback: suggestions, issues, contributions and ratings help to improve the extension and are encouraged. 
-* Source code: https://github.com/tpamula/webextension-window-titler
-* Submit a bug or a feature suggestion: https://github.com/tpamula/webextension-window-titler/issues
-* Rate: https://addons.mozilla.org/en-US/firefox/addon/window-titler
+* Source code: https://github.com/haferburg/window-titler-revived
+* Submit a bug or a feature suggestion: https://github.com/haferburg/window-titler-revived/issues
 
 Contributors
 ------------
 Thanks to those who contributed to this project:
+* [Tomasz Pamula](https://github.com/tpamula), author of the original Window Titler
 * [Framling](https://github.com/Framling)
 * [orchee](https://github.com/orchee)

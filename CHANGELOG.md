@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.1 (Window Titler Revived)
+
+Fixed:
+* Window titles stay empty after Firefox restores a session at startup.
+
+Changed:
+* Own add-on ID, so it can be signed as an unlisted add-on. Titles set with the original add-on don't carry over.
+
 ## v3.0
 
 Added:
